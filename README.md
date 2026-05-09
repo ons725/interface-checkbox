@@ -1,0 +1,1 @@
+Ce programme Java Swing crée une fenêtre graphique contenant deux cases à cocher (JCheckBox) et un bouton Etat. Lorsqu’on clique sur une case, un message s’affiche dans la console pour indiquer l’action effectuée. En cliquant sur le bouton Etat, le programme affiche si les deux cases sont cochées (true) ou non cochées (false).
